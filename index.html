@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spice Route Kitchen – Mughlai & North Indian, Main Street, Sample City</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Spice Route Kitchen</a>
+    <nav aria-label="Main">
+      <a class="hide" href="#menu">Menu</a>
+      <a class="hide" href="#about">About</a>
+      <a class="hide" href="#reserve">Reserve</a>
+      <a class="hide" href="#visit">Visit</a>
+      <button class="btn" id="cartBtn" aria-controls="drawer">Order<span id="cartCount">0</span></button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div class="status" id="status" role="status"><span class="dot"></span><span id="statusTxt">Checking hours…</span></div>
+  <h1>Chicken 65 at midnight.<span>Dum tea after.</span></h1>
+  <p>Mughlai and North Indian food on Main Street, from a tea stall that grew into Sample City's late-night family restaurant. Open 11:30 AM to 2:30 AM.</p>
+  <div class="row">
+    <a class="btn" href="#menu">See the menu</a>
+    <a class="btn alt" href="tel:+919176766866">Call 91767 66866</a>
+  </div>
+</div></div>
+
+<section id="menu"><div class="wrap">
+  <h2>Menu</h2>
+  <p class="sub">Tap Add to build an order, then send it to us on WhatsApp.</p>
+  <div class="tabs" role="tablist" id="tabs" aria-label="Menu categories"></div>
+  <div class="menu" id="menuGrid"></div>
+  <p class="note">Sample menu and prices for this site. Please confirm current items and prices with the restaurant when you order.</p>
+</div></section>
+
+<section id="about" class="alt-bg"><div class="wrap cols">
+  <div>
+    <h2>From tea stall to family restaurant</h2>
+    <p class="sub">Spice Route started as a small tea stall. Today the downstairs cafe still serves bun butter jam with dum tea, and the upstairs dining room looks out over the traffic of Main Street.</p>
+    <p class="sub">The menu is short, so food comes out fast. It gets crowded, especially in Ramadan, so come early.</p>
+  </div>
+  <div>
+    <div class="fact"><h3>Chicken 65</h3><p>The fiery signature dish.</p></div>
+    <div class="fact"><h3>Mutton biryani</h3><p>Tender meat, and a regular favourite.</p></div>
+    <div class="fact"><h3>Mutton samosa</h3><p>Real minced meat in a crunchy shell.</p></div>
+    <div class="fact"><h3>Window seats upstairs</h3><p>A good view of Main Street.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>What diners say</h2>
+  <p class="sub">Sample ratings for this demo: 4.5 out of 5.</p>
+  <div class="cols">
+    <div class="rev"><p>The mutton biryani is tender and the Chicken 65 has real heat.</p><small>Dinner guest</small></div>
+    <div class="rev"><p>Bun butter jam and dum tea at 1 AM. Nothing else compares.</p><small>Late-night regular</small></div>
+    <div class="rev"><p>Fast service, fair prices, and the upstairs view is great.</p><small>Family visit</small></div>
+  </div>
+  <p class="note">Sample testimonials for demo purposes only.</p>
+</div></section>
+
+<section id="reserve" class="alt-bg"><div class="wrap cols">
+  <div>
+    <h2>Reserve a table</h2>
+    <p class="sub">Send your request to us on WhatsApp. We'll confirm by reply.</p>
+  </div>
+  <form id="resForm" novalidate>
+    <label>Name<input id="rName" autocomplete="name" required></label>
+    <div class="two">
+      <label>Date<input id="rDate" type="date" required></label>
+      <label>Time<input id="rTime" type="time" required></label>
+    </div>
+    <div class="two">
+      <label>Guests<select id="rGuests"></select></label>
+      <label>Seating<select id="rSeat"><option>Upstairs</option><option>Downstairs cafe</option><option>No preference</option></select></label>
+    </div>
+    <label>Notes (optional)<textarea id="rNotes" rows="2"></textarea></label>
+    <div class="err" id="rErr" role="alert"></div>
+    <button class="btn" type="submit">Send request on WhatsApp</button>
+  </form>
+</div></section>
+
+<section id="visit"><div class="wrap cols">
+  <div>
+    <h2>Visit us</h2>
+    <p class="sub">Main Street (Main Street), Sample City, Tamil Nadu 600002</p>
+    <div class="fact"><h3>Hours</h3><p>Every day, 11:30 AM to 2:30 AM</p></div>
+    <div class="fact"><h3>Phone</h3><p><a href="tel:+919176766866">+91 91767 66866</a></p></div>
+    <div class="row">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Spice+Route+Kitchen+Main+Street+Sample+City" target="_blank" rel="noopener">Get directions</a>
+      <a class="btn alt" href="tel:+919176766866">Call now</a>
+    </div>
+  </div>
+  <div class="rev">
+    <h3 style="margin-bottom:8px">Good to know</h3>
+    <p>Arrive early at peak hours and during Ramadan.</p>
+    <p>Quick snacks and tea are in the downstairs cafe.</p>
+    <p>For takeaway, build an order above and send it on WhatsApp.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">&copy; <span id="yr"></span> Spice Route Kitchen, Main Street, Sample City. Unofficial demo website.</div></footer>
+
+<div id="scrim"></div>
+<aside id="drawer" aria-label="Your order" aria-hidden="true">
+  <div class="dh"><h2>Your order</h2><button class="btn alt" id="closeCart">Close</button></div>
+  <div id="lines"></div>
+  <div class="df">
+    <div class="tot"><span>Total</span><span id="total">₹0</span></div>
+    <label>Your name<input id="oName" autocomplete="name"></label>
+    <label>Pickup or table<select id="oType"><option>Takeaway</option><option>Dine in</option></select></label>
+    <div class="err" id="oErr" role="alert"></div>
+    <button class="btn" id="sendOrder">Send order on WhatsApp</button>
+  </div>
+</aside>
+
+<script src="script.js"></script>
+</body>
+</html>
